@@ -8476,7 +8476,7 @@ To create a view: copy its guide from Views > Reference Libraries > NAF Viewpoin
           <documentation>Points to the version history of the architecture work products, which is kept in Git.</documentation>
           <property key="NAF Viewpoint" value="A6"/>
           <property key="Architecture State" value="As-Is"/>
-          <property key="ArchiMate Viewpoint" value="—"/>
+          <property key="ArchiMate Viewpoint" value="Implementation and Migration"/>
         </element>
       </folder>
       <documentation>Enterprise level: architecture views of the whole enterprise, by NAF grid row.</documentation>
