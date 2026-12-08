@@ -8462,18 +8462,124 @@ To create a view: copy its guide from Views > Reference Libraries > NAF Viewpoin
           <property key="NAF Viewpoint" value="A7"/>
           <property key="Architecture State" value="As-Is"/>
         </element>
+        <element xsi:type="archimate:ArchimateDiagramModel" name="A6 Library Network Architecture Versions" id="id-8812210615854e4a8046e38ab4f67b02">
+          <child xsi:type="archimate:DiagramObject" id="id-c061cef5cbe048cd8a683bd703807f83" archimateElement="id-39580330be775d27b563bc575915c938">
+            <bounds x="203" y="118" width="120" height="55"/>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="id-3945b62df810414f99da89a8fad0314d" archimateElement="id-00d8f73206635812931176023c3a2b76">
+            <bounds x="353" y="118" width="120" height="55"/>
+          </child>
+          <child xsi:type="archimate:Note" id="id-36db7fe6e1ed4edbabc8ea46bef785a8" textAlignment="1">
+            <bounds x="19" y="12" width="185" height="80"/>
+            <content>Versions are the Git tags baseline-2026-12-08 of this repository</content>
+          </child>
+          <documentation>Points to the version history of the architecture work products, which is kept in Git.</documentation>
+          <property key="NAF Viewpoint" value="A6"/>
+          <property key="Architecture State" value="As-Is"/>
+          <property key="ArchiMate Viewpoint" value="—"/>
+        </element>
       </folder>
       <documentation>Enterprise level: architecture views of the whole enterprise, by NAF grid row.</documentation>
     </folder>
     <folder name="2 Domain" id="id-8d4e99c80df64278859cd26f8e789754">
+      <folder name="Reader Services" id="id-95a66f560ea541c09b7efe9a233d71c0">
+        <folder name="C Concepts" id="id-55622fb3f9fc4f93b263e33f48a57358">
+          <documentation>Domain-level views of grid row C Concepts for Reader Services. Name views &lt;code> &lt;Subject>; see the documentation of the grid-row folders of 1 Enterprise.</documentation>
+        </folder>
+        <folder name="S Service Specifications" id="id-97b1e8d7f83e498b9907f2b3bd1a7b6f">
+          <documentation>Domain-level views of grid row S Service Specifications for Reader Services. Name views &lt;code> &lt;Subject>; see the documentation of the grid-row folders of 1 Enterprise.</documentation>
+        </folder>
+        <folder name="L Logical Specifications" id="id-b23925d4efc747f1b5a7d6ffc78a099d">
+          <documentation>Domain-level views of grid row L Logical Specifications for Reader Services. Name views &lt;code> &lt;Subject>; see the documentation of the grid-row folders of 1 Enterprise.</documentation>
+        </folder>
+        <folder name="P Physical Resource Specifications" id="id-6c21c1ad18c24275903f4c2465fbf6bc">
+          <documentation>Domain-level views of grid row P Physical Resource Specifications for Reader Services. Name views &lt;code> &lt;Subject>; see the documentation of the grid-row folders of 1 Enterprise.</documentation>
+        </folder>
+        <folder name="A Architecture Foundation" id="id-a304c2368858436cba360dae30a1b494">
+          <documentation>Domain-level views of grid row A Architecture Foundation for Reader Services. Name views &lt;code> &lt;Subject>; see the documentation of the grid-row folders of 1 Enterprise.</documentation>
+        </folder>
+        <documentation>Domain Reader Services: architecture views of this domain, by NAF grid row. Views follow the same rules as in 1 Enterprise (naming, creation from the guides, view properties).</documentation>
+      </folder>
+      <folder name="Collection Services" id="id-398ef0abf88049948282c87733189b5b">
+        <folder name="C Concepts" id="id-76ec8abcdc9a4a8789f6bfb66df76105">
+          <documentation>Domain-level views of grid row C Concepts for Collection Services. Name views &lt;code> &lt;Subject>; see the documentation of the grid-row folders of 1 Enterprise.</documentation>
+        </folder>
+        <folder name="S Service Specifications" id="id-9819addfb6914e71a473220ec55d8b54">
+          <documentation>Domain-level views of grid row S Service Specifications for Collection Services. Name views &lt;code> &lt;Subject>; see the documentation of the grid-row folders of 1 Enterprise.</documentation>
+        </folder>
+        <folder name="L Logical Specifications" id="id-5b75771561df46e284357a258d0c5e1e">
+          <documentation>Domain-level views of grid row L Logical Specifications for Collection Services. Name views &lt;code> &lt;Subject>; see the documentation of the grid-row folders of 1 Enterprise.</documentation>
+        </folder>
+        <folder name="P Physical Resource Specifications" id="id-a966884ae44f45fcaeb31e48c872ab80">
+          <documentation>Domain-level views of grid row P Physical Resource Specifications for Collection Services. Name views &lt;code> &lt;Subject>; see the documentation of the grid-row folders of 1 Enterprise.</documentation>
+        </folder>
+        <folder name="A Architecture Foundation" id="id-3a4b225510064ab99c4b3f76c4b06b64">
+          <documentation>Domain-level views of grid row A Architecture Foundation for Collection Services. Name views &lt;code> &lt;Subject>; see the documentation of the grid-row folders of 1 Enterprise.</documentation>
+        </folder>
+        <documentation>Domain Collection Services: architecture views of this domain, by NAF grid row. Views follow the same rules as in 1 Enterprise (naming, creation from the guides, view properties).</documentation>
+      </folder>
       <documentation>Domain level: create one sub-folder per domain, each with the five grid-row folders (C Concepts ... A Architecture Foundation). Empty in the template.
 Views follow the same rules as in 1 Enterprise (naming, creation from the guides, view properties); see the documentation of the grid-row folders of 1 Enterprise.</documentation>
     </folder>
     <folder name="3 Programme" id="id-f5b326a19c5a48968c8cc345c8584496">
+      <folder name="Digital Library" id="id-e3acee109c384062a3f93cdd375af062">
+        <folder name="C Concepts" id="id-e0919b3d07bd404fab7db6e0927fac01">
+          <documentation>Programme-level views of grid row C Concepts for Digital Library. Name views &lt;code> &lt;Subject>; see the documentation of the grid-row folders of 1 Enterprise.</documentation>
+        </folder>
+        <folder name="S Service Specifications" id="id-e4d694ee970c4e28ace5704e2c6321c9">
+          <documentation>Programme-level views of grid row S Service Specifications for Digital Library. Name views &lt;code> &lt;Subject>; see the documentation of the grid-row folders of 1 Enterprise.</documentation>
+        </folder>
+        <folder name="L Logical Specifications" id="id-3fb084df4cca4871a4a90cffef16f06a">
+          <documentation>Programme-level views of grid row L Logical Specifications for Digital Library. Name views &lt;code> &lt;Subject>; see the documentation of the grid-row folders of 1 Enterprise.</documentation>
+        </folder>
+        <folder name="P Physical Resource Specifications" id="id-9a1a1397d1754849ba5c126add700516">
+          <documentation>Programme-level views of grid row P Physical Resource Specifications for Digital Library. Name views &lt;code> &lt;Subject>; see the documentation of the grid-row folders of 1 Enterprise.</documentation>
+        </folder>
+        <folder name="A Architecture Foundation" id="id-0031313624724ffcabe0320e8d750860">
+          <documentation>Programme-level views of grid row A Architecture Foundation for Digital Library. Name views &lt;code> &lt;Subject>; see the documentation of the grid-row folders of 1 Enterprise.</documentation>
+        </folder>
+        <documentation>Programme Digital Library: architecture views of this programme, by NAF grid row. Views follow the same rules as in 1 Enterprise (naming, creation from the guides, view properties).</documentation>
+      </folder>
       <documentation>Programme level: create one sub-folder per programme, each with the five grid-row folders. The programme carries the overall roadmap, shared transitions and shared components. Empty in the template.
 Views follow the same rules as in 1 Enterprise (naming, creation from the guides, view properties); see the documentation of the grid-row folders of 1 Enterprise.</documentation>
     </folder>
     <folder name="4 Project" id="id-d0029f766c8f450d94b4aa1cd43ed55f">
+      <folder name="LMS Replacement" id="id-d237624f83c44d15a8a643181e449c4a">
+        <folder name="C Concepts" id="id-7e4b0feb043543d09669f6d8d679a82b">
+          <documentation>Project-level views of grid row C Concepts for LMS Replacement. Name views &lt;code> &lt;Subject>; see the documentation of the grid-row folders of 1 Enterprise.</documentation>
+        </folder>
+        <folder name="S Service Specifications" id="id-e4cf83cd503f4a64b3cb5336140bec8d">
+          <documentation>Project-level views of grid row S Service Specifications for LMS Replacement. Name views &lt;code> &lt;Subject>; see the documentation of the grid-row folders of 1 Enterprise.</documentation>
+        </folder>
+        <folder name="L Logical Specifications" id="id-06b6e84d590144958a10e01d8e08279c">
+          <documentation>Project-level views of grid row L Logical Specifications for LMS Replacement. Name views &lt;code> &lt;Subject>; see the documentation of the grid-row folders of 1 Enterprise.</documentation>
+        </folder>
+        <folder name="P Physical Resource Specifications" id="id-9053cfc8360449c889df4789c32a23d0">
+          <documentation>Project-level views of grid row P Physical Resource Specifications for LMS Replacement. Name views &lt;code> &lt;Subject>; see the documentation of the grid-row folders of 1 Enterprise.</documentation>
+        </folder>
+        <folder name="A Architecture Foundation" id="id-02fee3475fe8403bb4316a21c519ebf3">
+          <documentation>Project-level views of grid row A Architecture Foundation for LMS Replacement. Name views &lt;code> &lt;Subject>; see the documentation of the grid-row folders of 1 Enterprise.</documentation>
+        </folder>
+        <documentation>Project LMS Replacement: architecture views of this project, by NAF grid row. Views follow the same rules as in 1 Enterprise (naming, creation from the guides, view properties).</documentation>
+      </folder>
+      <folder name="Self-Service Lending" id="id-9a5c8faf544a468e89f10cb294869522">
+        <folder name="C Concepts" id="id-eb8ba9e9dea847d2af4b7d5fbaf157e5">
+          <documentation>Project-level views of grid row C Concepts for Self-Service Lending. Name views &lt;code> &lt;Subject>; see the documentation of the grid-row folders of 1 Enterprise.</documentation>
+        </folder>
+        <folder name="S Service Specifications" id="id-788c94c4a3754e4c9de615555cf3b7a0">
+          <documentation>Project-level views of grid row S Service Specifications for Self-Service Lending. Name views &lt;code> &lt;Subject>; see the documentation of the grid-row folders of 1 Enterprise.</documentation>
+        </folder>
+        <folder name="L Logical Specifications" id="id-c6e7c998c06d49e28b3946ecd034a1c8">
+          <documentation>Project-level views of grid row L Logical Specifications for Self-Service Lending. Name views &lt;code> &lt;Subject>; see the documentation of the grid-row folders of 1 Enterprise.</documentation>
+        </folder>
+        <folder name="P Physical Resource Specifications" id="id-ecf2751d33294e20bdc9afd37f9e0382">
+          <documentation>Project-level views of grid row P Physical Resource Specifications for Self-Service Lending. Name views &lt;code> &lt;Subject>; see the documentation of the grid-row folders of 1 Enterprise.</documentation>
+        </folder>
+        <folder name="A Architecture Foundation" id="id-fe2d1cd2f482492b9f565c4d42f3001b">
+          <documentation>Project-level views of grid row A Architecture Foundation for Self-Service Lending. Name views &lt;code> &lt;Subject>; see the documentation of the grid-row folders of 1 Enterprise.</documentation>
+        </folder>
+        <documentation>Project Self-Service Lending: architecture views of this project, by NAF grid row. Views follow the same rules as in 1 Enterprise (naming, creation from the guides, view properties).</documentation>
+      </folder>
       <documentation>Project level: create one sub-folder per project, each with the five grid-row folders. A project belonging to a programme sets the view property Programme. Empty in the template.
 Views follow the same rules as in 1 Enterprise (naming, creation from the guides, view properties); see the documentation of the grid-row folders of 1 Enterprise.</documentation>
     </folder>
